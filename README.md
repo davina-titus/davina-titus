@@ -10,7 +10,7 @@
 > *IMPACT*
 ---
 
-## 🛠 Tech stack
+## 🛠 Tech stack 
 
 **Languages**
  
