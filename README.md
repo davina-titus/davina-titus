@@ -108,7 +108,7 @@ AI simulator that generates three career timelines from your background and goal
 ---
 
 <div align="center">
-  <i>Open to collabs, research, and building things that actually matter. Slide into my LinkedIn:) </i>
+  <i>Open to collabs, research, and building things that actually matter. Reach out to me on LinkedIn :) </i>
 </div>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
