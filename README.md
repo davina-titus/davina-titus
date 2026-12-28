@@ -7,7 +7,7 @@
 </div>
  
 ------------
-> *IMPACT*
+ *IMPACT*
 ------------
 
 ## 🛠 Tech stack 
